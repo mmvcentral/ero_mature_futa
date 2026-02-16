@@ -1,0 +1,43 @@
+X-Light Punch  Y-Strong Punch  Z-Dodge (Down+Z to throw)
+
+A-Light Kick   B-Strong Kick   C-Mode Activation
+
+* Dodge: Forward or Back + Z or X+A
+* Throw Attack: Y+B or Down+Z (Z in air)
+* Mode Activation: Y+A or C
+* Cancel Mode Activation: Y+A or C (hold Forward to run)
+* MAX1: Usable when in mode with 1+ power
+* MAX2: Usable when energy 1/4 or less in mode, or 2+ power in mode
+** Multi-button moves and mode activation use C as shortcut
+   e.g. With 2+ power, pressing C during basic hit cancels (costs 2) to activate mode
+   Similarly, with 2+ power, Y+A during basic hit activates mode (costs 2) and special
+*** NeoWave cancel: special during special hit costs 1 power
+
+Mature
+
+[Throws]
+Death Blow: (close) Forward or Back + Y
+Back Rush: (close) Forward or Back + B
+
+[Special]
+???????????: Down-Forward + A
+
+[Special Moves]
+Death Row: Down, Down-Back, Back + X or Y
+Sacrifice: Forward, Down, Down-Forward + X or Y
+Metal Massacre: Down, Down-Back, Back + A or B
+Despair: Down, Down-Forward, Forward + X or Y
+D Side: Back, Down-Back, Down, Down-Forward, Forward + A or B
+Heaven's Gate: Down, Down-Back, Back, Down-Back, Down, Down-Forward, Forward + A or B
+Ebony Tears: Down, Down-Forward, Forward, Down-Forward, Down, Down-Back, Back + X or Y
+
+[Super Moves]
+Heaven's Gate: Down, Down-Back, Back, Down, Forward + A or B
+Nocturnal Lights: Down, Down-Forward, Forward, Down, Down-Forward, Forward + X or Y
+
+[MAX Super]
+Heaven's Gate: Down, Down-Back, Back, Down, Forward + A+B or C
+Nocturnal Lights: Down, Down-Forward, Forward, Down, Down-Forward, Forward + X+Y or C
+
+[MAX2]
+ECSTASY 816: Forward, B, Y, A, Forward
